@@ -1,3 +1,10 @@
+## 1.3.3 | 12.3.26
+
+### Enhancements
+
+- Extend analyzer support to 14.x (`>=8.0.0 <15.0.0`)
+  - Replace `FieldElement.isSynthetic` (removed in analyzer 11) with a check based on `nonSynthetic`, which works across all supported versions
+
 ## 1.3.2 | 3.27.26
 
 ### Fixes

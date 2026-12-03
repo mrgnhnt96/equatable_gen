@@ -106,3 +106,14 @@ extension ElementX on Element {
     }
   }
 }
+
+extension FieldElementX on FieldElement {
+  /// Whether this field was synthesized by the analyzer (e.g. from an explicit
+  /// getter) rather than declared in source.
+  bool get isSynthetic {
+    final nonSynthetic = this.nonSynthetic;
+
+    return nonSynthetic is! FieldElement &&
+        nonSynthetic is! FormalParameterElement;
+  }
+}
